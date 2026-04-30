@@ -17,7 +17,7 @@ app.use(express.json()); // parse JSON bodies
 app.get('/', (req, res) => {
 	res.status(200).json({
 		message: 'Yatara Backend API is running',
-		docs: '/api/auth or /api/bookings',
+		docs: '/api/auth, /api/users, /api/bookings',
 	});
 });
 
@@ -26,9 +26,11 @@ app.get('/health', (req, res) => {
 });
 
 app.use('/api/auth', require('./routes/authRoutes'));
+app.use('/api/users', require('./routes/userRoutes'));
 app.use('/api/bookings', require('./routes/bookingRoutes'));
 app.use('/api/packages', require('./routes/packageRoutes'));
 app.use('/api/vehicles', require('./routes/vehicleRoutes'));
+app.use('/api/profits', require('./routes/profitRoutes'));
 
 // Error Handling
 app.use(notFound);

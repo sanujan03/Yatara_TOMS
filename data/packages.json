@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1,
+    "title": "Colombo City & Coastal Highlights",
+    "city": "Colombo",
+    "price": 75,
+    "durationDays": 1,
+    "description": "A day exploring Colombo's colonial sites, marketplaces and coastal promenade.",
+    "images": [
+      "https://picsum.photos/seed/colombo1/1200/800",
+      "https://picsum.photos/seed/colombo2/1200/800",
+      "https://picsum.photos/seed/colombo3/1200/800"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Gampaha Cultural & Nature Trail",
+    "city": "Gampaha",
+    "price": 85,
+    "durationDays": 1,
+    "description": "Discover local temples, small waterfalls and scenic village drives around Gampaha.",
+    "images": [
+      "https://picsum.photos/seed/gampaha1/1200/800",
+      "https://picsum.photos/seed/gampaha2/1200/800",
+      "https://picsum.photos/seed/gampaha3/1200/800"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Kalutara Beach & Temple Escape",
+    "city": "Kalutara",
+    "price": 95,
+    "durationDays": 1,
+    "description": "Relax on Kalutara's beaches and visit the iconic Kalutara Bodhiya temple.",
+    "images": [
+      "https://picsum.photos/seed/kalutara1/1200/800",
+      "https://picsum.photos/seed/kalutara2/1200/800",
+      "https://picsum.photos/seed/kalutara3/1200/800"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Kandy Heritage & Temple of the Tooth",
+    "city": "Kandy",
+    "price": 120,
+    "durationDays": 2,
+    "description": "Visit the Temple of the Tooth, Kandy Lake and Kandyan cultural performances.",
+    "images": [
+      "https://picsum.photos/seed/kandy1/1200/800",
+      "https://picsum.photos/seed/kandy2/1200/800",
+      "https://picsum.photos/seed/kandy3/1200/800"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Matale Spice & Mountain Excursion",
+    "city": "Matale",
+    "price": 100,
+    "durationDays": 1,
+    "description": "Spice garden visits and scenic viewpoints in the Matale hills.",
+    "images": [
+      "https://picsum.photos/seed/matale1/1200/800",
+      "https://picsum.photos/seed/matale2/1200/800",
+      "https://picsum.photos/seed/matale3/1200/800"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Nuwara Eliya Tea Country Retreat",
+    "city": "Nuwara Eliya",
+    "price": 180,
+    "durationDays": 2,
+    "description": "Tea estate tours, cool-climate gardens and colonial-era bungalows in Nuwara Eliya.",
+    "images": [
+      "https://picsum.photos/seed/nuwaraeliya1/1200/800",
+      "https://picsum.photos/seed/nuwaraeliya2/1200/800",
+      "https://picsum.photos/seed/nuwaraeliya3/1200/800"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Galle Fort & Southern Coast",
+    "city": "Galle",
+    "price": 140,
+    "durationDays": 2,
+    "description": "Walk the Galle Fort ramparts, visit lighthouse points and beachside cafés.",
+    "images": [
+      "https://picsum.photos/seed/galle1/1200/800",
+      "https://picsum.photos/seed/galle2/1200/800",
+      "https://picsum.photos/seed/galle3/1200/800"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Matara Coastal Sights",
+    "city": "Matara",
+    "price": 110,
+    "durationDays": 1,
+    "description": "Lighthouse visits, tranquil southern beaches and local markets in Matara.",
+    "images": [
+      "https://picsum.photos/seed/matara1/1200/800",
+      "https://picsum.photos/seed/matara2/1200/800",
+      "https://picsum.photos/seed/matara3/1200/800"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Hambantota Wildlife & Coastal Adventure",
+    "city": "Hambantota",
+    "price": 160,
+    "durationDays": 2,
+    "description": "Wildlife parks, coastal birdwatching and newly developed southern attractions.",
+    "images": [
+      "https://picsum.photos/seed/hambantota1/1200/800",
+      "https://picsum.photos/seed/hambantota2/1200/800",
+      "https://picsum.photos/seed/hambantota3/1200/800"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Jaffna Peninsula Cultural Tour",
+    "city": "Jaffna",
+    "price": 190,
+    "durationDays": 3,
+    "description": "Ancient temples, markets and island-hopping around the Jaffna peninsula.",
+    "images": [
+      "https://picsum.photos/seed/jaffna1/1200/800",
+      "https://picsum.photos/seed/jaffna2/1200/800",
+      "https://picsum.photos/seed/jaffna3/1200/800"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Kilinochchi Historical & Rural Route",
+    "city": "Kilinochchi",
+    "price": 130,
+    "durationDays": 2,
+    "description": "Rural landscapes, local life and lesser-known historic sites in Kilinochchi.",
+    "images": [
+      "https://picsum.photos/seed/kilinochchi1/1200/800",
+      "https://picsum.photos/seed/kilinochchi2/1200/800",
+      "https://picsum.photos/seed/kilinochchi3/1200/800"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Mannar Island & Coastal Heritage",
+    "city": "Mannar",
+    "price": 150,
+    "durationDays": 2,
+    "description": "Explore Mannar's coastline, birdlife and cultural intersections.",
+    "images": [
+      "https://picsum.photos/seed/mannar1/1200/800",
+      "https://picsum.photos/seed/mannar2/1200/800",
+      "https://picsum.photos/seed/mannar3/1200/800"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Mullaitivu Coastal & History Tour",
+    "city": "Mullaitivu",
+    "price": 160,
+    "durationDays": 2,
+    "description": "Coastal vistas and post-conflict heritage sites around Mullaitivu.",
+    "images": [
+      "https://picsum.photos/seed/mullaitivu1/1200/800",
+      "https://picsum.photos/seed/mullaitivu2/1200/800",
+      "https://picsum.photos/seed/mullaitivu3/1200/800"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Vavuniya Outback & Local Markets",
+    "city": "Vavuniya",
+    "price": 120,
+    "durationDays": 1,
+    "description": "A taste of regional markets and local culture in Vavuniya.",
+    "images": [
+      "https://picsum.photos/seed/vavuniya1/1200/800",
+      "https://picsum.photos/seed/vavuniya2/1200/800",
+      "https://picsum.photos/seed/vavuniya3/1200/800"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Batticaloa Lagoon & Coastal Life",
+    "city": "Batticaloa",
+    "price": 140,
+    "durationDays": 2,
+    "description": "Lagoon boat rides, local fisheries and eastern coastal cuisine in Batticaloa.",
+    "images": [
+      "https://picsum.photos/seed/batticaloa1/1200/800",
+      "https://picsum.photos/seed/batticaloa2/1200/800",
+      "https://picsum.photos/seed/batticaloa3/1200/800"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Ampara Adventure & Waterfalls",
+    "city": "Ampara",
+    "price": 135,
+    "durationDays": 2,
+    "description": "Waterfalls, riverine scenery and rural trails around Ampara.",
+    "images": [
+      "https://picsum.photos/seed/ampara1/1200/800",
+      "https://picsum.photos/seed/ampara2/1200/800",
+      "https://picsum.photos/seed/ampara3/1200/800"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Trincomalee Bay & Whale Watching",
+    "city": "Trincomalee",
+    "price": 200,
+    "durationDays": 3,
+    "description": "Whale/dolphin watching, pristine bays and Nilaveli beach time in Trincomalee.",
+    "images": [
+      "https://picsum.photos/seed/trincomalee1/1200/800",
+      "https://picsum.photos/seed/trincomalee2/1200/800",
+      "https://picsum.photos/seed/trincomalee3/1200/800"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Kurunegala Hill Country Drive",
+    "city": "Kurunegala",
+    "price": 105,
+    "durationDays": 1,
+    "description": "Scenic hill drives, rock outcrops and local temples near Kurunegala.",
+    "images": [
+      "https://picsum.photos/seed/kurunegala1/1200/800",
+      "https://picsum.photos/seed/kurunegala2/1200/800",
+      "https://picsum.photos/seed/kurunegala3/1200/800"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Puttalam Lagoon & Birdwatching",
+    "city": "Puttalam",
+    "price": 115,
+    "durationDays": 1,
+    "description": "Lagoon exploration and birdwatching hotspots around Puttalam.",
+    "images": [
+      "https://picsum.photos/seed/puttalam1/1200/800",
+      "https://picsum.photos/seed/puttalam2/1200/800",
+      "https://picsum.photos/seed/puttalam3/1200/800"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Anuradhapura Ancient City Highlights",
+    "city": "Anuradhapura",
+    "price": 170,
+    "durationDays": 2,
+    "description": "Heritage ruins, stupas and ancient irrigation systems in Anuradhapura.",
+    "images": [
+      "https://picsum.photos/seed/anuradhapura1/1200/800",
+      "https://picsum.photos/seed/anuradhapura2/1200/800",
+      "https://picsum.photos/seed/anuradhapura3/1200/800"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Polonnaruwa Ruins & Lakes",
+    "city": "Polonnaruwa",
+    "price": 165,
+    "durationDays": 2,
+    "description": "Cycle or drive the ancient city of Polonnaruwa and nearby reservoirs.",
+    "images": [
+      "https://picsum.photos/seed/polonnaruwa1/1200/800",
+      "https://picsum.photos/seed/polonnaruwa2/1200/800",
+      "https://picsum.photos/seed/polonnaruwa3/1200/800"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Badulla Hill Valleys & Waterfalls",
+    "city": "Badulla",
+    "price": 150,
+    "durationDays": 2,
+    "description": "Explore hill-country valleys, tea trails and waterfalls around Badulla.",
+    "images": [
+      "https://picsum.photos/seed/badulla1/1200/800",
+      "https://picsum.photos/seed/badulla2/1200/800",
+      "https://picsum.photos/seed/badulla3/1200/800"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Monaragala Rural Trails & Wildlife",
+    "city": "Monaragala",
+    "price": 140,
+    "durationDays": 2,
+    "description": "Outdoor trails and wildlife viewing in Monaragala district.",
+    "images": [
+      "https://picsum.photos/seed/monaragala1/1200/800",
+      "https://picsum.photos/seed/monaragala2/1200/800",
+      "https://picsum.photos/seed/monaragala3/1200/800"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Kegalle Gem Country & Waterfalls",
+    "city": "Kegalle",
+    "price": 125,
+    "durationDays": 1,
+    "description": "Visit rubber estates, gem mines and waterfalls near Kegalle.",
+    "images": [
+      "https://picsum.photos/seed/kegalle1/1200/800",
+      "https://picsum.photos/seed/kegalle2/1200/800",
+      "https://picsum.photos/seed/kegalle3/1200/800"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Ratnapura Gem Trails & Scenic Drives",
+    "city": "Ratnapura",
+    "price": 130,
+    "durationDays": 1,
+    "description": "Gem mining region tours and scenic countryside drives around Ratnapura.",
+    "images": [
+      "https://picsum.photos/seed/ratnapura1/1200/800",
+      "https://picsum.photos/seed/ratnapura2/1200/800",
+      "https://picsum.photos/seed/ratnapura3/1200/800"
+    ]
+  }
+]

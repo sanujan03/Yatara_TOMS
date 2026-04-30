@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "make": "Toyota",
+    "model": "Hiace",
+    "type": "van",
+    "seats": 12,
+    "pricePerDay": 90,
+    "licensePlate": "WP-HA-001",
+    "images": [
+      "https://picsum.photos/seed/hiace1/1200/800",
+      "https://picsum.photos/seed/hiace2/1200/800"
+    ]
+  },
+  {
+    "id": 2,
+    "make": "Suzuki",
+    "model": "Alto",
+    "type": "car",
+    "seats": 4,
+    "pricePerDay": 35,
+    "licensePlate": "WP-AL-002",
+    "images": [
+      "https://picsum.photos/seed/alto1/1200/800",
+      "https://picsum.photos/seed/alto2/1200/800"
+    ]
+  },
+  {
+    "id": 3,
+    "make": "Nissan",
+    "model": "Sunny",
+    "type": "car",
+    "seats": 5,
+    "pricePerDay": 45,
+    "licensePlate": "WP-SN-003",
+    "images": [
+      "https://picsum.photos/seed/sunny1/1200/800",
+      "https://picsum.photos/seed/sunny2/1200/800"
+    ]
+  },
+  {
+    "id": 4,
+    "make": "Toyota",
+    "model": "Corolla",
+    "type": "car",
+    "seats": 5,
+    "pricePerDay": 50,
+    "licensePlate": "WP-CR-004",
+    "images": [
+      "https://picsum.photos/seed/corolla1/1200/800",
+      "https://picsum.photos/seed/corolla2/1200/800"
+    ]
+  },
+  {
+    "id": 5,
+    "make": "Mitsubishi",
+    "model": "Pajero",
+    "type": "jeep",
+    "seats": 7,
+    "pricePerDay": 120,
+    "licensePlate": "WP-PJ-005",
+    "images": [
+      "https://picsum.photos/seed/pajero1/1200/800",
+      "https://picsum.photos/seed/pajero2/1200/800"
+    ]
+  },
+  {
+    "id": 6,
+    "make": "Isuzu",
+    "model": "D-Max",
+    "type": "pickup",
+    "seats": 5,
+    "pricePerDay": 75,
+    "licensePlate": "WP-DM-006",
+    "images": [
+      "https://picsum.photos/seed/dmax1/1200/800",
+      "https://picsum.photos/seed/dmax2/1200/800"
+    ]
+  },
+  {
+    "id": 7,
+    "make": "Bajaj",
+    "model": "RE",
+    "type": "three-wheeler",
+    "seats": 3,
+    "pricePerDay": 25,
+    "licensePlate": "WP-RE-007",
+    "images": [
+      "https://picsum.photos/seed/re1/1200/800",
+      "https://picsum.photos/seed/re2/1200/800"
+    ]
+  },
+  {
+    "id": 8,
+    "make": "Tata",
+    "model": "Xenon",
+    "type": "pickup",
+    "seats": 5,
+    "pricePerDay": 70,
+    "licensePlate": "WP-XN-008",
+    "images": [
+      "https://picsum.photos/seed/xenon1/1200/800",
+      "https://picsum.photos/seed/xenon2/1200/800"
+    ]
+  },
+  {
+    "id": 9,
+    "make": "Hyundai",
+    "model": "H-1",
+    "type": "minivan",
+    "seats": 10,
+    "pricePerDay": 95,
+    "licensePlate": "WP-H1-009",
+    "images": [
+      "https://picsum.photos/seed/h1_1/1200/800",
+      "https://picsum.photos/seed/h1_2/1200/800"
+    ]
+  },
+  {
+    "id": 10,
+    "make": "Mercedes",
+    "model": "Sprinter",
+    "type": "minivan",
+    "seats": 14,
+    "pricePerDay": 160,
+    "licensePlate": "WP-SP-010",
+    "images": [
+      "https://picsum.photos/seed/sprinter1/1200/800",
+      "https://picsum.photos/seed/sprinter2/1200/800"
+    ]
+  }
+]

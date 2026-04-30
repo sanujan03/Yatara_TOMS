@@ -4,6 +4,7 @@ import API from '../../services/api';
 import Card from '../../components/ui/Card';
 import { FiBook, FiCheckCircle, FiClock, FiXCircle } from 'react-icons/fi';
 import Table from '../../components/ui/Table';
+import ProfitWidgets from '../../components/dashboard/ProfitWidgets';
 
 const Dashboard = () => {
   const [stats, setStats] = useState({
@@ -51,6 +52,7 @@ const Dashboard = () => {
         <div className="glass-surface rounded-[20px] p-6 text-[#E6F4F1]/70">Loading dashboard...</div>
       ) : (
         <>
+          <ProfitWidgets />
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
             {statCards.map((stat) => (
               <Card key={stat.label} className="flex items-center gap-4">

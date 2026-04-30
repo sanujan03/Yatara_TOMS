@@ -34,13 +34,26 @@ export const AuthProvider = ({ children }) => {
     }
   };
 
+  // allow components to refresh auth user after profile updates
+  const refreshProfile = async () => {
+    try {
+      const { data } = await API.get('/auth/profile');
+      setUser(data);
+      return data;
+    } catch (error) {
+      localStorage.removeItem('token');
+      setUser(null);
+      return null;
+    }
+  };
+
   const login = async (email, password) => {
     try {
       const { data } = await API.post('/auth/login', { email, password });
       localStorage.setItem('token', data.token);
       setUser(data);
       toast.success('Logged in successfully');
-      navigate(data.role === 'admin' || data.role === 'staff' ? '/admin' : '/customer/bookings');
+      navigate(data.role === 'admin' ? '/admin' : data.role === 'staff' ? '/staff' : '/customer/bookings');
       return true;
     } catch (error) {
       toast.error(error.response?.data?.message || 'Login failed');
@@ -75,6 +88,7 @@ export const AuthProvider = ({ children }) => {
     login,
     register,
     logout,
+    refreshProfile,
   };
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

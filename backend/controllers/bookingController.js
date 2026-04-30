@@ -1,4 +1,5 @@
 const Booking = require('../models/Booking');
+const { createProfitForBooking } = require('./profitController');
 
 const normalizeToDateOnly = (value) => {
   const date = new Date(value);
@@ -155,6 +156,7 @@ const updateBooking = async (req, res) => {
       }
     }
 
+    const previousStatus = booking.status;
     if (req.body.status !== undefined) booking.status = req.body.status;
     if (req.body.package !== undefined) booking.package = req.body.package;
     if (req.body.vehicle !== undefined) booking.vehicle = req.body.vehicle;
@@ -167,6 +169,20 @@ const updateBooking = async (req, res) => {
     if (req.body.totalPrice !== undefined) booking.totalPrice = req.body.totalPrice;
 
     const updatedBooking = await booking.save();
+
+    // If booking just moved to completed, record profit
+    try {
+      if (previousStatus !== 'completed' && updatedBooking.status === 'completed') {
+        const amount =
+          updatedBooking.totalPrice !== undefined && updatedBooking.totalPrice !== null
+            ? Number(updatedBooking.totalPrice)
+            : 0;
+        await createProfitForBooking(updatedBooking._id, amount, new Date());
+      }
+    } catch (err) {
+      console.error('Profit creation failed:', err);
+    }
+
     return res.json(updatedBooking);
   }
 

@@ -27,6 +27,6 @@ router.route('/')
 router.route('/:id')
   .get(getBookingById) // owner or admin/staff can view
   .put(updateBooking) // admin/staff full update, owner restricted self-service update
-  .delete(authorize('admin'), deleteBooking); // admin only (soft delete)
+  .delete(authorize('admin', 'staff'), deleteBooking); // admin/staff can cancel bookings
 
 module.exports = router;

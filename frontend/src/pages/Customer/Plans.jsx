@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, useRef } from 'react';
 import toast from 'react-hot-toast';
 import { useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import API from '../../services/api';
 import Card from '../../components/ui/Card';
 import Input from '../../components/ui/Input';
 import Button from '../../components/ui/Button';
+import { sriLankaCdnAssets } from '../../assets/sriLankaCdnAssets';
 
 const LOCAL_PACKAGES = [
   {
@@ -14,6 +15,7 @@ const LOCAL_PACKAGES = [
     duration: 2,
     price: 18000,
     isLocal: true,
+    images: [sriLankaCdnAssets.destinations.Sigiriya],
   },
   {
     _id: 'local-kandy',
@@ -22,6 +24,7 @@ const LOCAL_PACKAGES = [
     duration: 3,
     price: 15000,
     isLocal: true,
+    images: [sriLankaCdnAssets.destinations.Kandy],
   },
   {
     _id: 'local-ella',
@@ -30,6 +33,7 @@ const LOCAL_PACKAGES = [
     duration: 3,
     price: 22000,
     isLocal: true,
+    images: [sriLankaCdnAssets.destinations.Ella],
   },
   {
     _id: 'local-galle',
@@ -38,6 +42,7 @@ const LOCAL_PACKAGES = [
     duration: 2,
     price: 16500,
     isLocal: true,
+    images: [sriLankaCdnAssets.destinations.Galle || sriLankaCdnAssets.intro],
   },
   {
     _id: 'local-nuwara-eliya',
@@ -46,6 +51,7 @@ const LOCAL_PACKAGES = [
     duration: 3,
     price: 20500,
     isLocal: true,
+    images: [sriLankaCdnAssets.destinations['Nuwara Eliya']],
   },
   {
     _id: 'local-yala',
@@ -54,6 +60,7 @@ const LOCAL_PACKAGES = [
     duration: 2,
     price: 24000,
     isLocal: true,
+    images: [sriLankaCdnAssets.destinations.Yala],
   },
   {
     _id: 'local-bentota',
@@ -62,6 +69,7 @@ const LOCAL_PACKAGES = [
     duration: 2,
     price: 17000,
     isLocal: true,
+    images: [sriLankaCdnAssets.intro],
   },
   {
     _id: 'local-trincomalee',
@@ -70,6 +78,7 @@ const LOCAL_PACKAGES = [
     duration: 3,
     price: 23000,
     isLocal: true,
+    images: [sriLankaCdnAssets.intro],
   },
   {
     _id: 'local-anuradhapura',
@@ -78,6 +87,7 @@ const LOCAL_PACKAGES = [
     duration: 2,
     price: 16000,
     isLocal: true,
+    images: [sriLankaCdnAssets.intro],
   },
   {
     _id: 'local-mirissa',
@@ -86,6 +96,7 @@ const LOCAL_PACKAGES = [
     duration: 2,
     price: 19500,
     isLocal: true,
+    images: [sriLankaCdnAssets.destinations.Mirissa],
   },
   {
     _id: 'local-arugam-bay',
@@ -94,6 +105,7 @@ const LOCAL_PACKAGES = [
     duration: 3,
     price: 22500,
     isLocal: true,
+    images: [sriLankaCdnAssets.intro],
   },
 ];
 
@@ -140,6 +152,7 @@ const Plans = () => {
   const [searchParams] = useSearchParams();
   const editBookingId = searchParams.get('editBooking');
   const bookingFromState = location.state?.booking;
+  const formRef = useRef(null);
 
   const [packages, setPackages] = useState([]);
   const [vehicles, setVehicles] = useState([]);
@@ -226,6 +239,15 @@ const Plans = () => {
     [packages, formData.packageId]
   );
 
+  const packageCards = useMemo(
+    () =>
+      packages.map((pkg) => ({
+        ...pkg,
+        coverImage: pkg.images?.[0] || sriLankaCdnAssets.intro,
+      })),
+    [packages]
+  );
+
   const calculatedPrice = useMemo(() => {
     if (!selectedPackage) return 0;
     return Number(selectedPackage.price || 0) * Number(formData.numberOfPeople || 0);
@@ -240,6 +262,19 @@ const Plans = () => {
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
+  };
+
+  const handleSelectPackage = (pkg) => {
+    setFormData((prev) => ({
+      ...prev,
+      packageId: pkg._id,
+      destination: prev.destination || pkg.destination || '',
+    }));
+    toast.success(`${pkg.name} selected`);
+    // Scroll to form with smooth behavior
+    setTimeout(() => {
+      formRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
   };
 
   const handleSubmit = async (e) => {
@@ -334,7 +369,53 @@ const Plans = () => {
         </p>
       </div>
 
-      <Card>
+      <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+        {packageCards.map((pkg) => (
+          <Card 
+            key={pkg._id} 
+            className={`overflow-hidden p-0 transition-all duration-300 ${
+              formData.packageId === pkg._id 
+                ? 'ring-2 ring-[#10B981] shadow-[0_0_22px_rgba(16,185,129,0.3)]' 
+                : ''
+            }`}
+          >
+            <div className="h-48 overflow-hidden border-b border-[#10B981]/20">
+              <img src={pkg.coverImage} alt={pkg.name} className="h-full w-full object-cover" />
+            </div>
+            <div className="space-y-3 p-5">
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <h2 className="text-xl font-semibold text-[#E6F4F1]">{pkg.name}</h2>
+                  <p className="text-sm text-[#E6F4F1]/70">{pkg.destination || 'Sri Lanka'}</p>
+                </div>
+                <span className="rounded-full border border-[#10B981]/30 bg-[#10B981]/15 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[#E6F4F1]">
+                  {pkg.duration ? `${pkg.duration}D / ${pkg.duration > 1 ? pkg.duration - 1 : 0}N` : 'Custom'}
+                </span>
+              </div>
+              <p className="text-sm leading-relaxed text-[#E6F4F1]/75">{pkg.description || 'Curated travel package for Sri Lanka.'}</p>
+              <div className="flex items-center justify-between gap-3">
+                <div>
+                  <p className="text-xs uppercase tracking-wide text-[#E6F4F1]/65">Starting From</p>
+                  <p className="text-lg font-semibold text-[#E6F4F1]">LKR {Number(pkg.price || 0).toLocaleString()}</p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleSelectPackage(pkg)}
+                  className={`rounded-[20px] border px-4 py-2 text-sm font-semibold transition ${
+                    formData.packageId === pkg._id
+                      ? 'border-[#10B981] bg-[#10B981]/30 text-[#E6F4F1]'
+                      : 'border-[#10B981]/45 bg-[#064E3B]/70 text-[#E6F4F1] hover:bg-[#064E3B]/95'
+                  }`}
+                >
+                  {formData.packageId === pkg._id ? '✓ Selected' : 'Select Package'}
+                </button>
+              </div>
+            </div>
+          </Card>
+        ))}
+      </div>
+
+      <Card ref={formRef}>
         <form className="space-y-5" onSubmit={handleSubmit}>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <div>

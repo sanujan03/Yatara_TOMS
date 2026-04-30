@@ -8,6 +8,7 @@ const packageSchema = mongoose.Schema(
     duration: { type: Number }, // days
     price: { type: Number, required: true },
     maxPeople: { type: Number },
+    images: [{ type: String }],
   },
   { timestamps: true }
 );

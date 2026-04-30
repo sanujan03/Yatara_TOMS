@@ -5,7 +5,8 @@ import { FiHome, FiBook, FiTruck, FiUsers, FiLogOut, FiMap } from 'react-icons/f
 
 const Sidebar = () => {
   const { user, logout } = useAuth();
-  const isAdminLike = user?.role === 'admin' || user?.role === 'staff';
+  const isAdmin = user?.role === 'admin';
+  const isStaff = user?.role === 'staff';
 
   const customerLinks = [
     { to: '/customer/bookings', label: 'My Bookings', icon: FiBook },
@@ -16,17 +17,27 @@ const Sidebar = () => {
   const adminLinks = [
     { to: '/admin', label: 'Dashboard', icon: FiHome },
     { to: '/admin/bookings', label: 'Bookings', icon: FiBook },
+    { to: '/admin/packages', label: 'Packages', icon: FiMap },
     { to: '/admin/vehicles', label: 'Vehicles', icon: FiTruck },
     { to: '/admin/users', label: 'Users', icon: FiUsers },
   ];
 
-  const links = isAdminLike ? adminLinks : customerLinks;
+  const staffLinks = [
+    { to: '/staff', label: 'Dashboard', icon: FiHome },
+    { to: '/staff/bookings', label: 'Bookings', icon: FiBook },
+    { to: '/staff/customers', label: 'Customers', icon: FiUsers },
+    { to: '/staff/profile', label: 'Profile', icon: FiUsers },
+    { to: '/staff/packages', label: 'Packages', icon: FiMap },
+    { to: '/staff/vehicles', label: 'Vehicles', icon: FiTruck },
+  ];
+
+  const links = isAdmin ? adminLinks : isStaff ? staffLinks : customerLinks;
 
   return (
     <aside className="glass-sidebar fixed bottom-0 left-0 right-0 z-30 border-t border-[#10B981]/30 md:top-3 md:bottom-3 md:left-3 md:w-64 md:border md:border-r md:border-t">
       <div className="hidden border-b border-[#10B981]/25 px-6 py-5 md:block">
         <h1 className="text-2xl font-bold tracking-tight text-[#E6F4F1]">Yatara</h1>
-        <p className="text-sm text-[#E6F4F1]/70">{isAdminLike ? 'Admin / Staff' : 'Customer'}</p>
+        <p className="text-sm text-[#E6F4F1]/70">{isAdmin ? 'Admin' : isStaff ? 'Staff' : 'Customer'}</p>
       </div>
       <nav className="grid grid-cols-4 gap-1 p-2 md:block md:px-3 md:py-5">
         {links.map((link) => (
